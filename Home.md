@@ -1,2 +1,3 @@
 Welcome to the composer wiki!
-[Importing Text]
+
+[Importing Text](importText)
