@@ -12,6 +12,8 @@ You can access binaries through the [http://performous.org/download downloads pa
 * Qt 5 or higher (QtCore, QtGui, QtXml, Phonon) Qt5 multimedia lib
 * FFmpeg libs (AVFormat)
 
+  sudo apt install cmake pkgconf libavutil-dev libavcodec-dev libavformat-dev libswscale-dev libavresample-dev qtdeclarative5-dev qtmultimedia5-dev
+
 === Obtaining source code ===
  git clone git://github.com/performous/composer.git
 
